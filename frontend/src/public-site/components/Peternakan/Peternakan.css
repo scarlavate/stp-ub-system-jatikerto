@@ -1,0 +1,109 @@
+/**
+ * Aktivitas Peternakan — header section above the livestock table.
+ * Layout: 4 photos arranged around centered title + paragraph.
+ *
+ *   [photo1] [photo2 — wide]      Aktivitas
+ *                                 Peternakan      [photo4]
+ *                  [photo3]      [paragraph]
+ */
+
+.peternakan-section {
+  position: relative;
+  width: 100%;
+  margin-top: 60px;
+  padding: 40px 24px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.peternakan-content {
+  width: min(620px, 100%);
+  text-align: center;
+  z-index: 2;
+  padding: 0 18px;
+}
+
+.peternakan-content h2 {
+  font-size: clamp(42px, 6.4vw, 78px);
+  line-height: 1.05;
+  color: #4f6f52;
+  font-weight: 700;
+  letter-spacing: -2px;
+  margin: 0;
+}
+
+.peternakan-content p {
+  margin: 22px auto 0;
+  font-size: clamp(15px, 1.5vw, 18px);
+  line-height: 1.55;
+  color: #4f6f52;
+  max-width: 520px;
+}
+
+.peternakan-images {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+}
+
+.peternakan-images img {
+  position: absolute;
+  object-fit: cover;
+  border-radius: 16px;
+  display: block;
+  transition: transform 0.5s ease;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.peternakan-images img:hover { transform: scale(1.03); }
+
+/* Left side — 2 photos */
+.peternakan-images.left img:nth-child(1) {
+  width: 175px;
+  height: 220px;
+  top: 20px;
+  left: 28px;
+}
+
+.peternakan-images.left img:nth-child(2) {
+  width: 290px;
+  height: 280px;
+  top: 0;
+  left: 215px;
+}
+
+/* Right side — 1 wide photo */
+.peternakan-images.right img:nth-child(1) {
+  width: 360px;
+  height: 280px;
+  top: 0;
+  right: 28px;
+}
+
+@media (max-width: 1100px) {
+  .peternakan-images img { transform: scale(0.82); }
+}
+
+@media (max-width: 900px) {
+  .peternakan-section {
+    flex-direction: column;
+    padding: 40px 16px 16px;
+  }
+
+  .peternakan-images { position: relative; height: 260px; margin-bottom: 20px; }
+
+  .peternakan-images img { transform: scale(0.7); }
+
+  .peternakan-images.left img:nth-child(1) { left: 4%; top: 20px; }
+  .peternakan-images.left img:nth-child(2) { left: 38%; top: 10px; }
+  .peternakan-images.right img:nth-child(1) { right: 4%; top: 10px; }
+}
+
+@media (max-width: 600px) {
+  .peternakan-images { display: none; }
+}
