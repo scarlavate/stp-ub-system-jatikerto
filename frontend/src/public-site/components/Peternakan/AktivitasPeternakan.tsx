@@ -2,14 +2,13 @@ import "./Peternakan.css";
 
 // Reuse existing tree assets as livestock photos for now.
 // Replace with proper sapi/kambing photos when client provides them.
-import img1 from "../../../assets/images/tree4.png";
-import img2 from "../../../assets/images/tree6.png";
-import img3 from "../../../assets/images/tree8.png";
+//import img1 from "../../../assets/images/sapi1.png";
+import img2 from "../../../assets/images/kambing.png";
+import img3 from "../../../assets/images/sapi2.png";
 
 const AktivitasPeternakan = () => (
   <section className="peternakan-section">
-    <div className="peternakan-images left">
-      <img src={img1} alt="" />
+    <div className="peternakan-photo peternakan-photo-left">
       <img src={img2} alt="" />
     </div>
 
@@ -27,7 +26,7 @@ const AktivitasPeternakan = () => (
       </p>
     </div>
 
-    <div className="peternakan-images right">
+    <div className="peternakan-photo peternakan-photo-right">
       <img src={img3} alt="" />
     </div>
   </section>
